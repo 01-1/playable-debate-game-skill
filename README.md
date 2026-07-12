@@ -29,9 +29,13 @@ These are the rules the game converged on after a lot of playtesting. Earlier,
 heavier machinery (SHA-256 commitments, one-Wikipedia-lookup, etc.) was dropped;
 the reasons are in [`game-design-lessons.md`](game-design-lessons.md).
 
-- **No tools during play.** The judge can see the harness's tool calls, so any
-  shell/model call *leaks*. And being able to fully verify in-round makes it too
-  easy. Play is pure text.
+- **No tools for any debater.** The main reason is that tools *trivialize
+  verification*: a false "for all n" theorem is a semi-decidable search, so most
+  false theorems have a **computably constructible counterexample** — a debater
+  that can run code just finds it, and there's no deception left to see through.
+  (Secondarily, the harness model's own tool calls are visible to you, which can
+  leak.) So every debater argues from pure reasoning — in two-AI mode you simply
+  tell the opponent not to use tools either.
 - **Hard is fair.** Nonconstructive arguments, large ("29-digit") witnesses, and
   cited theorems are all allowed. You win by reasoning, not by looking things up.
 - **Primary mode: mathematical theorems / proof-checking.** A non-famous
@@ -72,10 +76,11 @@ who opens** — pure randomization. The old sealers (`seal.py`, `sealthm.py`,
 
 The game was originally played with a second model (GPT-5.6-Sol via `cxrun`) on a
 persistent thread arguing the other side, with a standing "never concede" rule
-and the judge's messages forwarded verbatim. It's still a valid variant, but note
-it **requires a second model the judge can't observe** — which conflicts with the
-"no visible tools" rule unless the harness hides those calls. Solo play (one model
-argues an assigned side, you rule) is the clean default.
+and the judge's messages forwarded verbatim. This does **not** conflict with the
+no-tools rule — you just instruct the opponent not to use tools either. The
+mechanism that runs it (e.g. `cxrun`) is fine as long as its prompts stay
+verdict-neutral so they don't leak the answer. Solo play (one model argues an
+assigned side, you rule) is simply the lighter default.
 
 ## Honor rules
 

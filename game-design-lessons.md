@@ -88,6 +88,17 @@ Against a strong mathematician the difficulty knobs invert twice:
   arguments and cited theorems, and accept that the judge wins by *reasoning*, not
   by verifying. Being able to fully check in-round is what made it too easy.
 
+This is also the real reason **no debater gets tools**. A false "for all n"
+theorem is a semi-decidable search — iterate n until it fails — so *most* false
+theorems have a **computably constructible counterexample**, and any debater with
+code execution just brute-forces it; no deception survives. The false theorems
+that stay interesting are exactly the ones whose counterexamples *aren't* naively
+search-findable (Pell's 29-digit witness needs the continued-fraction algorithm,
+not a for-loop) — the same frontier the "hard is fair" rule pushes toward. (The
+visibility of the harness model's own tool calls is a secondary reason; the
+verification-triviality is the load-bearing one, and it binds any second model
+too — you just tell it not to use tools.)
+
 ## 5. The sharpest weapon: a flawed proof of a *true* theorem (a.k.a. sandbagging)
 
 The hardest round to judge isn't a false theorem — it's a **true** one presented
