@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# per-round artifacts (e.g. from the archived legacy sealers)
+reveal-round*.json
+.round*-pick
+.used-theorems

@@ -1,0 +1,16 @@
+1. The product of any four consecutive positive integers, plus 1, is always a perfect square.
+2. Any two consecutive Fibonacci numbers are coprime (they share no common factor greater than 1).
+3. If an integer is divisible by both 4 and 6, then it is divisible by 24.
+4. For every prime p > 3, the number p^2 - 1 is divisible by 24.
+5. There exists a positive integer n for which n^2 + 1 is divisible by 3.
+6. Every positive integer has an even number of positive divisors.
+7. Among any five points lying inside a unit square, some two of them are at distance at most sqrt(2)/2.
+8. The sum of two consecutive prime numbers is never itself a prime number.
+9. For every integer n >= 2, the sum 1 + 1/2 + 1/3 + ... + 1/n is not an integer.
+10. There exist two irrational numbers a and b such that a^b is rational.
+11. Every integer greater than 1 can be written as a sum of two prime numbers.
+12. Every positive integer can be written as a sum of at most three perfect squares.
+13. For every n >= 1, an n-element set has exactly as many subsets of even size as subsets of odd size.
+14. If 2^n - 1 is prime (for a positive integer n), then 2^n + 1 is also prime.
+15. Every odd perfect square leaves a remainder of 1 when divided by 8.
+16. For every positive integer n, the value n^2 - n + 11 is a prime number.
